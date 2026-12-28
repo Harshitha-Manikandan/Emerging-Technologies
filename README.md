@@ -4,7 +4,9 @@ An open repository for exploring, documenting, and experimenting with emerging t
 
 ## Contents
 
-This repository is currently being set up. Projects, examples, documentation, and exercises will be added here as the collection grows.
+- [Baseline Assessment Results](baseline_results.txt) - Week 1 assessment for the AI-powered student assistant project, covering Cisco networking, emerging technologies, current skills, and future learning objectives.
+
+This repository is also being set up with additional projects, examples, documentation, and exercises as the collection grows.
 
 ## Getting Started
 
