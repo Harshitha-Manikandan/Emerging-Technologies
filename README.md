@@ -8,6 +8,12 @@ An open repository for exploring, documenting, and experimenting with emerging t
 
 This repository is also being set up with additional projects, examples, documentation, and exercises as the collection grows.
 
+## CMD References
+
+- [CMD1.jpg](CMD1.jpg)
+- [CMD2.jpg](CMD2.jpg)
+- [CMD3.jpg](CMD3.jpg)
+
 ## Getting Started
 
 1. Clone the repository:
